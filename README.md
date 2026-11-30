@@ -5,7 +5,9 @@ A hands-on portfolio demonstrating PostgreSQL database administration, high avai
 ## About This Repository
 
 This repository contains practical PostgreSQL projects and database administration labs developed to demonstrate real-world DBA and database engineering skills.
+
 The projects cover PostgreSQL infrastructure deployment, high availability, disaster recovery, backup automation, database maintenance, and operational monitoring.
+
 The primary focus is building, configuring, testing, and documenting reliable PostgreSQL environments.
 
 ## Technical Skills Demonstrated
@@ -16,6 +18,7 @@ The primary focus is building, configuring, testing, and documenting reliable Po
 - HAProxy connection routing
 - AWS infrastructure provisioning with Terraform
 - PostgreSQL backup automation and monitoring
+- Python-based PostgreSQL monitoring
 - Logical replication
 - Database maintenance and index bloat investigation
 - Linux administration and Bash scripting
@@ -47,6 +50,7 @@ Documentation and configuration:
 ### 2. PostgreSQL Backup Automation
 
 **Technologies:** PostgreSQL, Bash, pg_dump, pg_restore, Cron
+
 Demonstrates automated PostgreSQL backup operations with separate daily, weekly, and monthly backup schedules.
 
 Key capabilities:
@@ -101,6 +105,27 @@ Explores PostgreSQL table and index bloat, monitoring techniques, and database m
 Documentation:
 - [Table and index bloat](docs/maintenance/postgresql-table-index-bloat.md)
 
+### 6. Python PostgreSQL Monitoring
+
+**Technologies:** Python, PostgreSQL, psycopg
+
+Demonstrates how Python can be integrated with PostgreSQL administration to build database monitoring automation.
+
+Key components:
+- Python script for PostgreSQL monitoring.
+- PostgreSQL connectivity using the psycopg driver.
+- Dependency management through `requirements.txt`.
+- Monitoring documentation and execution instructions.
+
+Documentation:
+- [Python PostgreSQL monitoring](docs/maintenance/postgresql-python-monitoring.md)
+
+Script:
+- `scripts/monitor.py`
+
+Dependencies:
+- `requirements.txt`
+
 ## Repository Structure
 
 ```text
@@ -121,9 +146,11 @@ postgresql-dba-labs/
 │   └── pg-ha-3/
 ├── scripts/
 │   ├── backup/
-│   └── monitoring/
+│   ├── monitoring/
+│   └── monitor.py
 ├── terraform/
 ├── .gitignore
+├── requirements.txt
 └── README.md
 ```
 
@@ -138,7 +165,8 @@ postgresql-dba-labs/
 | Cloud | AWS |
 | Infrastructure as Code | Terraform |
 | Operating system | Linux |
-| Automation | Bash and Cron |
+| Automation | Bash, Python and Cron |
+| PostgreSQL connectivity | psycopg |
 | Collaboration platform | Mattermost |
 
 ## Learning and Testing Approach
