@@ -1,35 +1,32 @@
-\# PostgreSQL Minor-Version Upgrade
+# PostgreSQL Minor-Version Upgrade
 
-This directory contains documentation for PostgreSQL minor-version upgrades, including preparation, backup, installation, post-upgrade validation, and rollback considerations.
+Documentation and practical procedures for performing PostgreSQL minor-version upgrades safely.
 
+## Available Runbooks
 
+### PostgreSQL 17.11 → 17.12
 
-\## Available Runbooks
+| Item | Details |
+|---|---|
+| Platform | CentOS Stream 9 |
+| Installation method | PostgreSQL Global Development Group (PGDG) RPM packages |
+| Upgrade type | Minor-version upgrade |
 
-\### PostgreSQL 17.11 to 17.12
+[**View PostgreSQL 17.11 → 17.12 Upgrade Runbook**](postgresql-17.11-to-17.12.md)
 
-\[PostgreSQL 17.11 to 17.12 Upgrade Runbook](postgresql-17.11-to-17.12.md)
+## What This Runbook Covers
 
+- Pre-upgrade health checks and preparation
+- Database, configuration, and systemd override backups
+- Logical replication validation
+- PostgreSQL release-note review
+- B-tree index compatibility checks and maintenance
+- PostgreSQL package upgrade and service restart
+- Post-upgrade database and replication validation
+- Rollback planning and considerations
 
+## Upgrade Outcome
 
-This runbook documents a minor-version upgrade performed on a CentOS Stream 9 Linux environment using PostgreSQL Global Development Group (PGDG) RPM packages.
+**Successfully upgraded PostgreSQL from 17.11 to 17.12.**
 
-
-
-\*\*Covered procedures:\*\*
-
-\- Pre-upgrade checks and preparation
-
-\- Database and configuration backups
-
-\- Logical replication validation
-
-\- Release-note review and index maintenance
-
-\- PostgreSQL package upgrade
-
-\- Service startup and post-upgrade validation
-
-\- Rollback considerations
-
-\*\*Upgrade result:\*\* PostgreSQL 17.12 successfully installed and validated.
+Post-upgrade validation confirmed that the PostgreSQL service started successfully, databases were accessible, and logical replication resumed streaming.
